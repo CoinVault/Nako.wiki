@@ -7,7 +7,7 @@ The cost for adding a new coin is **0.3 BTC** per year.
 6 month hosting is also available.  
 Payment in other coins (get in touch for details).  
 
-Non Bitcoin blockchains may require significant dev work, please get in touch to get an idea of time and cost.
+Non-Bitcoin blockchains may require significant dev work, please get in touch to get an idea of time and cost.
 
 ###How to add a coin?
 Please send an email to support@coinvault.io with the following details:
