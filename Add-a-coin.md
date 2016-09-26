@@ -20,8 +20,10 @@ Please send an email to support@coinvault.io with the following details:
 If not already added the coin will get an HD coin type [see this link](https://github.com/satoshilabs/slips/blob/master/slip-0044.md).
 
 The coin must have the following RPC methods available
-RPC methods used by Nako(the block explorer)
+RPC methods used by Nako (the block explorer)
 + getinfo
 + getrawtrasnaction
 + getblock
 + send
+
+*If docker scripts are provided we may reduce the cost of adding a coin.
