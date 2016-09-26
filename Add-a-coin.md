@@ -2,19 +2,24 @@
 
 ####CoinVault is designed for low hosting cost.  
 
-The cost for adding a new coin is **0.3 BTC** per year (minimum 6 month hosting) payable also in other coins.  
-*For adding coins that are not Bitcoin based please get in touch for cost.
+The cost for adding a new coin is **0.3 BTC** per year.  
+
+6 month hosting is also available.  
+Payment in other coins (get in touch for details).  
+
+Non Bitcoin blockchains may require significant dev work, please get in touch to get an idea of time and cost.
 
 ###How to add a coin?
 Please send an email to support@coinvault.io with the following details:
 
-- Bitcointalk.org thread
-- Github source
-- Coin symbol and exchanges (exchanges are optional)
-- An icon/logo for the coin that matches 
+- Bitcointalk.org thread.
+- Github source.
+- Coin symbol and exchanges (exchanges are optional).
+- A link to an icon/logo for the coin. 
 
-If not already added the coin will get an HD coin type [see this link](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
+If not already added the coin will get an HD coin type [see this link](https://github.com/satoshilabs/slips/blob/master/slip-0044.md).
 
+The coin must have the following RPC methods available
 RPC methods used by Nako(the block explorer)
 + getinfo
 + getrawtrasnaction
