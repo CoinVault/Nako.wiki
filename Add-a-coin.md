@@ -22,7 +22,7 @@ If not already added the coin will get an HD coin type [see this link](https://g
 The coin must have the following RPC methods available
 RPC methods used by Nako (the block explorer)
 + getinfo
-+ getrawtransaction
++ getrawtrasnaction
 + getblock
 + send
 
