@@ -26,4 +26,4 @@ RPC methods used by Nako (the block explorer)
 + getblock
 + send
 
-*If docker scripts are provided we may reduce the cost of adding a coin.
+*If docker scripts are provided we may reduce the cost of adding a coin [see here](https://github.com/CoinVault/Nako/tree/master/docker).
