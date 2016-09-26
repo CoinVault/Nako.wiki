@@ -1,4 +1,4 @@
-###  Support for any alternative blockchain that is forked from the Bitcoin protocol.
+###  Out of box support for blockchains that root forked from Bitcoin.
 
 RPC methods used by Nako(the block explorer)
 + getinfo
