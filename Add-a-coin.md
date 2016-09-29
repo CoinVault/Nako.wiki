@@ -1,4 +1,6 @@
-## We are happy to accommodate any coin in our family of coins.
+## Add a new coin to CoinVault guide
+
+### We are happy to accommodate any coin in our family of coins.
 
 ####CoinVault is designed for low hosting cost.  
 
