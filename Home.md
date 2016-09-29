@@ -1,6 +1,6 @@
 ### CoinVault Documentation. 
 
-Here you'll useful guides on how to use CoinVault and about crypto currency in general
+Here you'll useful guides on how to use CoinVault.
 
 
 + [Adding a new coin](https://github.com/CoinVault/Nako/wiki/Add-a-coin)
