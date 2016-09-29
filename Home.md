@@ -1,4 +1,4 @@
-### Here you'll find useful links and information on how to use CoinVault. 
+### CoinVault Documentation. 
 
 + [Adding a new coin](https://github.com/CoinVault/Nako/wiki/Add-a-coin)
 + Importing a mnemonic
