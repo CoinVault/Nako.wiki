@@ -1,4 +1,4 @@
-## CoinVault add coin guide
+## CoinVault - add coin guide
 
 ### We are happy to accommodate any coin in our family of coins.
 
