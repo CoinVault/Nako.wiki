@@ -4,7 +4,7 @@
 
 ####CoinVault is designed for low hosting cost.  
 
-The cost for adding a new coin is **1 BTC** per year.  
+The cost for adding a new coin is **1 BTC**, then 0.3 BTC per year.  
 
 6 month hosting is also available.  
 Payment in other coins (get in touch for details).  
